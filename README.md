@@ -34,13 +34,9 @@ const Mehran = {
 
 ## 🛠 Tech Stack
 
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![TailwindCSS](https://skillicons.dev/icons?i=tailwind)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![React](https://skillicons.dev/icons?i=react)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
+| ![](https://skillicons.dev/icons?i=html) | ![](https://skillicons.dev/icons?i=css) | ![](https://skillicons.dev/icons?i=tailwind) | ![](https://skillicons.dev/icons?i=js) |
+|:-:|:-:|:-:|:-:|
+| ![](https://skillicons.dev/icons?i=react) | ![](https://skillicons.dev/icons?i=git) | ![](https://skillicons.dev/icons?i=github) |
 
 ---
 
