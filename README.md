@@ -42,6 +42,15 @@ const Mehran = {
 
 ## 🚀 Featured Projects
 
+### 🚀 Tailwind React SPA Admin Dashboard
+A modern and responsive admin dashboard SPA built with React and Tailwind CSS.
+Includes reusable components, data tables, forms, charts, validation, dark mode, and feature-based architecture.
+
+Live Demo: [Tailwind React SPA Admin](https://tailwind-react-spa-admin.vercel.app)
+Source Code: [GitHub Repo](https://github.com/MehranFathi81/tailwind-react-spa-admin)
+
+---
+
 ### 📚 Library CRUD App
 A fully interactive personal library web application with user authentication, CRUD operations for books, dashboard cards, filters, modals, and toast messages. Built using HTML, CSS, and Vanilla JavaScript with fetch API connected to JSONBin.io.
 
@@ -50,12 +59,12 @@ Source Code: [GitHub Repo](https://github.com/MehranFathi81/Library-CRUD)
 
 ---
 
-### 📖 JavaScript Libraries Reference
-A curated repository documenting **useful JavaScript libraries**, with brief descriptions and official links.  
-Perfect for learning and referencing libraries for projects.
+## 📖 Learning Resources
+
+### JavaScript Libraries Reference
+A curated repository documenting useful JavaScript libraries with brief descriptions and official links.
 
 Source Code: [JavaScript Libraries Reference](https://github.com/MehranFathi81/javascript-libraries-reference)
-
 
 ---
 
